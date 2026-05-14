@@ -1,0 +1,36 @@
+## Ekran koruyucu özelliğe sahip bir otomatik bir ekran koruyucu saat uygulaması | .EXE
+
+
+burada bir ssat uygulaması yer alır. Amacı sadece saati göstermek olup sistem kapanmadan (veya boşta kalınca) otomatik olarak
+çalışmasıdır. Sistemin boşta kaldığını anlar ve uygulamayı otomatik olarak aktif eder. Ayrıca bunun ayrı olarak .exe uzantılı oldugu için
+birey kendiside istediği zaman istediği yerde çalıştırabilir.
+
+## Özellikler
+|
+|
+-- .exe uzantılı uygulamaya sahip olma
+-- kolayca okunulabilir kod yapısı
+-- otomatik date(Hours and Minute) değeri alabilmesi
+-- karanlık tema uyumlu
+-- ESC tuşu ile kolayca çıkış
+-- isteğe bağlı olarak başlangıçta veya kapanışta otomatik çalıştırılabilir
+
+
+# Kurulum
+
+### Gerekli Kütüphaneler 
+
+Python 3.8 ve üzeri sürüm ile çalıştırılabilir.
+
+'''bash
+pip install customtkinter
+
+'''open program
+python clock.py
+
+Conversation to .exe
+pip install pyinstaller
+pyinstaller --noconfirm --onefile --windowed clock.py
+
+# Licance
+An automatic screensaver clock application with screensaver feature | .EXE @2025 TÜm Hakları Saklıdır.
