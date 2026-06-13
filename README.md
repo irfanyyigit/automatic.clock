@@ -167,15 +167,3 @@ Available color themes:
 
 **Fade animation too fast or slow:**
 - Adjust the sleep interval in the fade_in() function
-
----
-
-## Author
-
-Developed for minimalist screensaver and desktop clock applications
-
----
-
-## License
-
-This project is open source and available for educational and personal use.
